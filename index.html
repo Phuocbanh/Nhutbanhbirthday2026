@@ -1369,11 +1369,31 @@
 
     <style id="performanceOptimizations">
         img { content-visibility: auto; }
+        #customCursorDot,
+        #customCursorRing { display: none !important; }
+        .letter-signature-source {
+            left: 50% !important;
+            top: 8px !important;
+            width: 250px !important;
+            transform: translateX(-50%) !important;
+            filter: drop-shadow(0 0 10px rgba(212,175,55,.28)) !important;
+        }
+        @media (hover: hover) and (pointer: fine) {
+            #customCursorDot,
+            #customCursorRing { display: block !important; }
+        }
         @media (max-width: 767px) {
             .backdrop-blur-md,
             .backdrop-blur-xl {
                 -webkit-backdrop-filter: none !important;
                 backdrop-filter: none !important;
+            }
+            #customCursorDot,
+            #customCursorRing,
+            .cursor-click-ripple { display: none !important; }
+            .letter-signature-source {
+                top: 10px !important;
+                width: 238px !important;
             }
         }
         @media (prefers-reduced-motion: reduce) {
@@ -1612,9 +1632,9 @@
                             <div class="letter-signature-composition">
                                 <span class="letter-signature-role">Your husband</span>
                                 <span class="letter-signature-source-window" aria-hidden="true">
-                                    <img class="letter-signature-source" src="assets/optimized/signature-phuoc.webp" alt="" decoding="async" loading="lazy">
+                                    <img class="letter-signature-source" src="assets/optimized/signature-gold.webp" alt="" decoding="async" loading="eager">
                                 </span>
-                                <img class="letter-seal-source" src="assets/optimized/seal-phuoc.webp" alt="Dấu mộc tình yêu của Đậu Phộng" decoding="async" loading="lazy">
+                                <img class="letter-seal-source" src="assets/optimized/seal-phuoc.webp" alt="Dấu mộc tình yêu của Đậu Phộng" decoding="async" loading="eager">
                                 <span class="letter-signature-name">Đỗ Hữu Phước</span>
                             </div>
                         </div>
@@ -2481,6 +2501,11 @@
         function initCustomLuxuryCursor() {
             const dot = document.getElementById('customCursorDot');
             const ring = document.getElementById('customCursorRing');
+            if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+                if (dot) dot.remove();
+                if (ring) ring.remove();
+                return;
+            }
             if (!dot || !ring) return;
 
             let mouseX = window.innerWidth / 2;
