@@ -1,0 +1,14 @@
+GÓI XUẤT BẢN CLOUDFLARE — MAI NHÚT
+Phiên bản: 2026-08-11
+
+CÁCH ĐƯA LÊN MẠNG
+1. Đăng nhập Cloudflare Dashboard.
+2. Mở Workers & Pages, tạo ứng dụng Pages bằng Direct Upload.
+3. Kéo thả toàn bộ thư mục này hoặc tệp ZIP mai-nhut-cloudflare.zip.
+4. Chờ Cloudflare cấp địa chỉ có đuôi pages.dev và mở thử trên điện thoại.
+
+LƯU Ý
+- index.html phải nằm ở cấp đầu tiên của gói; cấu trúc này đã được chuẩn bị sẵn.
+- Không đổi tên hoặc tách thư mục assets khỏi index.html.
+- Một số font, hiệu ứng và ảnh trang trí lấy từ Internet; trang cần kết nối mạng để hiển thị đầy đủ.
+- Ảnh/video cá nhân, chữ ký và dấu mộc đang dùng đã được đóng cùng gói.

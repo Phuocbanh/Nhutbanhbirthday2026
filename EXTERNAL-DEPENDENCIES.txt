@@ -1,0 +1,25 @@
+CÁC ĐỊA CHỈ BÊN NGOÀI ĐƯỢC TRANG WEB SỬ DỤNG
+Ghi nhận ngày: 2026-08-11
+
+http://www.w3.org/2000/svg
+https://assets.mixkit.co/videos/preview/mixkit-romantic-couple-looking-at-each-other-41584-large.mp4
+https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js
+https://cdn.tailwindcss.com
+https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js
+https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js
+https://fonts.googleapis.com
+https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;800;900&display=swap
+https://fonts.gstatic.com
+https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&q=85&w=1200
+https://images.unsplash.com/photo-1542282811-943ef1a977c3?auto=format&fit=crop&q=85&w=1200
+https://images.unsplash.com/photo-1572014228772-d67640f1e39f?auto=format&fit=crop&q=85&w=1200
+https://images.unsplash.com/photo-1764015939108-7963106fa73b?auto=format&fit=crop&q=85&w=1200
+https://unpkg.com/lucide@latest
+
+Mục đích chính:
+- Tailwind CSS: bố cục và kiểu giao diện.
+- Google Fonts: Montserrat, Open Sans và Plus Jakarta Sans.
+- Lucide: biểu tượng.
+- canvas-confetti: hiệu ứng chúc mừng.
+- GSAP + ScrollTrigger: chuyển động khi cuộn.
+- Unsplash/Mixkit: tài nguyên trang trí hoặc nguồn dự phòng.
